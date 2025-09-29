@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  /* colors */
+  --color-purple-100: #f1f0fb;
+  --color-purple-200: #f1f0fb;
+  --color-purple-300: #eae8ff;
+  --color-purple-400: #897fff;
+  --color-purple-500: #a0a3bd;
+  --color-purple-600: #897fff;
+  --color-purple-700: #4a3aff;
+  --color-neutral-200: #fbfbfe;
+  --color-neutral-300: #f1f2f9;
+  --color-neutral-400: #d9dbe9;
+  --color-neutral-500: #a0a3bd;
+  --color-neutral-600: #6f6c8f;
+  --color-neutral-700: #514f6e;
+  --color-neutral-800: #170f49;
+
+  /* shadows */
+  --shadow-neutral-1: 0 0.5px 1px rgba(25, 33, 61, 4%);
+  --shadow-neutral-2: 0 1px 8px rgba(25, 33, 61, 6%);
+  --shadow-neutral-3: 0 2px 15px rgba(25, 33, 61, 10%);
+  --shadow-neutral-4: 0 5px 30px rgba(25, 33, 61, 6%);
+  --shadow-neutral-5: 0 12px 40px rgba(25, 33, 61, 5%);
+  --shadow-neutral-6: 0 23px 53px rgba(25, 33, 61, 7%);
+  --shadow-primary-1: 0 0.5px 1px rgba(74, 58, 255, 7%);
+  --shadow-primary-2: 0 1px 4px rgba(74, 58, 255, 6%);
+  --shadow-primary-3: 0 2px 6px rgba(74, 58, 255, 10%);
+  --shadow-primary-4: 0 5px 15px rgba(74, 58, 255, 6%);
+  --shadow-primary-5: 0 12px 26px rgba(74, 58, 255, 7%);
+  --shadow-primary-6: 0 20px 25px rgba(74, 58, 255, 8%);
+
+  /* font */
+  --font-inter: "Inter", "sans-serif";
+}
+
+@layer base {
+  body {
+    @apply font-inter h-screen;
+  }
+}
+
